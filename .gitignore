@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Datasets & Models
+C50train/
+C50test/
+*.h5
+*.keras
+
+# Environment & OS
+.env
+.DS_Store
+Thumbs.db
